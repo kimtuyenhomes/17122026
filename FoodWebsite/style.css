@@ -1,0 +1,25 @@
+body {
+    background-color: blanchedalmond;
+    font-family: 'Times New Roman', Times, serif
+}
+div {
+    border: 1px solid blue;
+    border-radius: 5px;
+}
+h1{
+    color: rgb(38, 93, 128);
+    text-align: center;
+    font-size: 50px;
+}
+
+img {
+    width: 600px;
+}
+/* Cách đưa ảnh ra giữa khung hình? */
+
+span{
+    font-weight: bold;
+}
+.container{
+    text-align: center;
+}
